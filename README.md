@@ -41,11 +41,10 @@ To build upon the baseline implementation, several structural and hyperparameter
 ---
 
 ### 🖼️ Results Showcase
-Once you generate style transfer outputs, place them in your repository and display them here:
 
 | Content Image | Style Image | Generated Masterpiece |
 | :---: | :---: | :---: |
-| ![Content](content.jpg) | ![Style](style.jpg) | ![Generated](generated.jpg) |
+| ![Content](Content_image.png) | ![Style](Style_image.png) | ![Generated](Generated.png) |
 
 ---
 
